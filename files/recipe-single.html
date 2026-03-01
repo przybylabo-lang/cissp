@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crispy Cottage Cheese Pizza Bowls (48g Protein!) | Protein & Thyme</title>
+  <meta name="description" content="These crispy cottage cheese pizza bowls are our #1 most-saved recipe. Zero flour, 48g protein, done in 25 minutes. Step-by-step with photos.">
+  <link rel="canonical" href="https://proteinandthyme.com/cottage-cheese-pizza-bowls">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Recipe",
+    "name":"Crispy Cottage Cheese Pizza Bowls",
+    "description":"High-protein pizza bowls made with a crispy cottage cheese base. Zero flour, 48g protein per serving.",
+    "image":"https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800",
+    "author":{"@type":"Person","name":"Sarah Chen"},
+    "datePublished":"2025-01-15",
+    "prepTime":"PT10M",
+    "cookTime":"PT15M",
+    "totalTime":"PT25M",
+    "recipeYield":"2 servings",
+    "nutrition":{"@type":"NutritionInformation","calories":"380","proteinContent":"48g","fatContent":"14g","carbohydrateContent":"18g"},
+    "recipeIngredient":["2 cups whole-milk cottage cheese","4 large eggs","1/2 cup marinara sauce","1/2 lb ground turkey","1 cup shredded mozzarella","Italian seasoning, garlic powder, salt"],
+    "recipeInstructions":[{"@type":"HowToStep","text":"Preheat oven to 400°F."},{"@type":"HowToStep","text":"Blend cottage cheese and 2 eggs until completely smooth."},{"@type":"HowToStep","text":"Pour into an oven-safe skillet and bake 12 minutes until set and edges are golden."},{"@type":"HowToStep","text":"Meanwhile brown the turkey with garlic and Italian seasoning."},{"@type":"HowToStep","text":"Top the baked base with marinara, turkey, and mozzarella. Broil 3 minutes."}],
+    "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"847"}
+  }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Breadcrumb */
+    .breadcrumb { padding:1rem 0; font-size:0.8rem; color:var(--mid-gray); }
+    .breadcrumb a { color:var(--mid-gray); text-decoration:none; }
+    .breadcrumb a:hover { color:var(--rust); }
+    .breadcrumb span { margin:0 0.4rem; }
+
+    /* Recipe Layout */
+    .recipe-layout {
+      max-width:1200px;
+      margin:0 auto;
+      padding:0 2rem 4rem;
+      display:grid;
+      grid-template-columns:1fr 320px;
+      gap:4rem;
+      align-items:start;
+    }
+    .recipe-main {}
+
+    /* Recipe Hero Image */
+    .recipe-hero-img {
+      border-radius:20px;
+      overflow:hidden;
+      aspect-ratio:16/9;
+      margin-bottom:2rem;
+    }
+    .recipe-hero-img img { width:100%; height:100%; object-fit:cover; display:block; }
+
+    /* Recipe Header */
+    .recipe-header { margin-bottom:1.5rem; }
+    .recipe-header .tag-row { display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.75rem; }
+    .recipe-tag { display:inline-block; background:var(--soft-tan); border-radius:2rem; padding:0.28rem 0.75rem; font-size:0.72rem; font-weight:600; color:var(--mid-gray); text-transform:uppercase; letter-spacing:0.08em; }
+    .recipe-tag.featured { background:var(--rust); color:white; }
+    .recipe-header h1 { font-family:'Playfair Display',serif; font-size:clamp(1.8rem,4vw,2.8rem); line-height:1.2; margin-bottom:0.75rem; }
+    .recipe-header .byline { font-size:0.84rem; color:var(--mid-gray); margin-bottom:1rem; }
+    .recipe-header .byline a { color:var(--rust); text-decoration:none; }
+    .recipe-header .description { font-size:1.05rem; color:var(--mid-gray); line-height:1.85; }
+
+    /* Star Rating */
+    .rating-row { display:flex; align-items:center; gap:0.75rem; margin:1rem 0; }
+    .stars { color:var(--gold); font-size:1.1rem; letter-spacing:2px; }
+    .rating-count { font-size:0.82rem; color:var(--mid-gray); }
+    .rating-leave { font-size:0.82rem; color:var(--rust); text-decoration:none; }
+
+    /* Quick Stats Bar */
+    .quick-stats {
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      background:var(--soft-tan);
+      border-radius:16px;
+      padding:1.25rem;
+      margin:2rem 0;
+      gap:1rem;
+    }
+    .qs-item { text-align:center; }
+    .qs-item .label { font-size:0.65rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--mid-gray); margin-bottom:0.3rem; font-weight:600; }
+    .qs-item .value { font-size:1.15rem; font-weight:700; color:var(--charcoal); font-family:'Playfair Display',serif; }
+    .qs-item.protein .value { color:var(--rust); }
+
+    /* Action buttons */
+    .action-row { display:flex; gap:0.75rem; flex-wrap:wrap; margin-bottom:2rem; }
+    .action-btn { display:inline-flex; align-items:center; gap:0.4rem; padding:0.6rem 1.1rem; border-radius:2rem; font-size:0.82rem; font-weight:600; border:1.5px solid var(--light-gray); background:white; cursor:pointer; text-decoration:none; color:var(--charcoal); transition:all 0.2s; font-family:'DM Sans',sans-serif; }
+    .action-btn:hover { border-color:var(--rust); color:var(--rust); }
+    .action-btn.save { background:var(--rust); color:white; border-color:var(--rust); }
+    .action-btn.save:hover { background:var(--terracotta); }
+
+    /* Tip Box */
+    .tip-box { background:linear-gradient(135deg,#f0ebe0,#e8e4dc); border-left:4px solid var(--gold); border-radius:0 12px 12px 0; padding:1.2rem 1.5rem; margin:2rem 0; }
+    .tip-box .tip-label { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; font-weight:700; color:var(--gold); margin-bottom:0.4rem; }
+    .tip-box p { font-size:0.9rem; line-height:1.75; color:var(--charcoal); }
+
+    /* Ingredients */
+    .ingredients-section { margin:2rem 0; }
+    .ingredients-section h2 { font-family:'Playfair Display',serif; font-size:1.5rem; margin-bottom:1.2rem; }
+    .servings-control { display:flex; align-items:center; gap:0.75rem; margin-bottom:1.5rem; }
+    .servings-control label { font-size:0.82rem; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:var(--mid-gray); }
+    .servings-control .btn-count { width:30px; height:30px; border-radius:50%; border:2px solid var(--light-gray); background:white; font-size:1rem; cursor:pointer; display:flex; align-items:center; justify-content:center; font-weight:700; transition:all 0.2s; }
+    .servings-control .btn-count:hover { border-color:var(--rust); color:var(--rust); }
+    .servings-control .count { font-size:1.1rem; font-weight:700; min-width:2rem; text-align:center; }
+
+    .ing-group { margin-bottom:1.5rem; }
+    .ing-group h4 { font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; font-weight:700; color:var(--mid-gray); border-bottom:1px solid var(--light-gray); padding-bottom:0.5rem; margin-bottom:0.75rem; }
+    .ing-list { list-style:none; }
+    .ing-list li { display:flex; gap:0.75rem; align-items:baseline; padding:0.5rem 0; border-bottom:1px solid rgba(232,228,220,0.5); font-size:0.92rem; }
+    .ing-list li .amount { font-weight:700; min-width:60px; color:var(--rust); flex-shrink:0; }
+    .ing-list li input[type=checkbox] { accent-color:var(--rust); width:16px; height:16px; flex-shrink:0; cursor:pointer; }
+    .ing-list li.checked { opacity:0.5; text-decoration:line-through; }
+
+    /* Instructions */
+    .instructions-section { margin:2.5rem 0; }
+    .instructions-section h2 { font-family:'Playfair Display',serif; font-size:1.5rem; margin-bottom:1.5rem; }
+    .step { display:flex; gap:1.25rem; margin-bottom:1.75rem; align-items:flex-start; }
+    .step-num { width:38px; height:38px; border-radius:50%; background:var(--rust); color:white; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.95rem; flex-shrink:0; margin-top:2px; }
+    .step-body h4 { font-weight:700; margin-bottom:0.4rem; font-size:1rem; }
+    .step-body p { color:var(--mid-gray); font-size:0.93rem; line-height:1.8; }
+    .step-body .time-tag { display:inline-block; background:var(--soft-tan); border-radius:2rem; padding:0.2rem 0.6rem; font-size:0.7rem; font-weight:600; color:var(--mid-gray); margin-top:0.5rem; }
+
+    /* Nutrition Table */
+    .nutrition-section { background:var(--soft-tan); border-radius:16px; padding:2rem; margin:2.5rem 0; }
+    .nutrition-section h2 { font-family:'Playfair Display',serif; font-size:1.4rem; margin-bottom:1.2rem; }
+    .nutrition-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; }
+    .nut-item { background:white; border-radius:10px; padding:1rem; text-align:center; }
+    .nut-item strong { display:block; font-size:1.4rem; font-weight:700; color:var(--charcoal); }
+    .nut-item strong.hi { color:var(--rust); }
+    .nut-item small { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--mid-gray); }
+    .nut-disclaimer { font-size:0.75rem; color:var(--mid-gray); margin-top:1rem; line-height:1.6; }
+
+    /* Reviews */
+    .reviews-section { margin:2.5rem 0; }
+    .reviews-section h2 { font-family:'Playfair Display',serif; font-size:1.5rem; margin-bottom:1.5rem; }
+    .review-card { background:white; border-radius:14px; padding:1.5rem; margin-bottom:1rem; }
+    .review-header { display:flex; align-items:center; gap:0.75rem; margin-bottom:0.75rem; }
+    .reviewer-avatar { width:42px; height:42px; border-radius:50%; background:var(--soft-tan); display:flex; align-items:center; justify-content:center; font-size:1.1rem; }
+    .reviewer-name { font-weight:600; font-size:0.9rem; }
+    .review-date { font-size:0.75rem; color:var(--mid-gray); }
+    .review-stars { color:var(--gold); font-size:0.9rem; margin-bottom:0.5rem; }
+    .review-text { font-size:0.9rem; color:var(--mid-gray); line-height:1.75; }
+
+    @media(max-width:960px){
+      .recipe-layout{grid-template-columns:1fr;gap:2rem;}
+      .quick-stats{grid-template-columns:repeat(3,1fr);}
+      .nutrition-grid{grid-template-columns:repeat(2,1fr);}
+    }
+    @media(max-width:600px){
+      .quick-stats{grid-template-columns:repeat(2,1fr);}
+    }
+  </style>
+</head>
+<body>
+
+<div class="announce-bar">🎉 Free "30g Every Meal" 7-day plan — <a href="meal-plan.html">grab it here →</a></div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">Protein &amp; Thyme<span>High-Protein Recipes for Real Life</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="recipes.html" class="active">Recipes</a>
+      <a href="about.html">About</a>
+      <a href="nutrition-tips.html">Nutrition Tips</a>
+      <a href="meal-planner.html">Meal Planner</a>
+      <a href="meal-plan.html" class="nav-cta">Free Meal Plan</a>
+    </nav>
+    <button class="hamburger" onclick="document.getElementById('mob-nav').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mob-nav">
+    <a href="index.html">Home</a><a href="recipes.html">Recipes</a><a href="about.html">About</a><a href="nutrition-tips.html">Nutrition Tips</a><a href="meal-planner.html">Meal Planner</a><a href="meal-plan.html">Free Meal Plan</a>
+  </div>
+</header>
+
+<div class="ad-wrap"><div class="ad-unit ad-leaderboard">Advertisement</div></div>
+
+<div class="container">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a><span>›</span>
+    <a href="recipes.html">Recipes</a><span>›</span>
+    <a href="recipes.html">Dinner</a><span>›</span>
+    Cottage Cheese Pizza Bowls
+  </div>
+</div>
+
+<div class="recipe-layout">
+  <main class="recipe-main">
+
+    <!-- Recipe Hero -->
+    <div class="recipe-hero-img fade-in">
+      <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&q=85" alt="Crispy Cottage Cheese Pizza Bowls on a wooden table">
+    </div>
+
+    <div class="recipe-header fade-in-1">
+      <div class="tag-row">
+        <span class="recipe-tag featured">⭐ Editor's Pick</span>
+        <span class="recipe-tag">Dinner</span>
+        <span class="recipe-tag">Meal Prep</span>
+        <span class="recipe-tag">Gluten-Free</span>
+      </div>
+      <h1>Crispy Cottage Cheese Pizza Bowls</h1>
+      <div class="byline">By <a href="about.html">Sarah Chen</a> · Published January 15, 2025 · Updated Feb 2025</div>
+
+      <div class="rating-row">
+        <div class="stars">★★★★★</div>
+        <span class="rating-count">4.9 from 847 ratings</span>
+        <a href="#reviews" class="rating-leave">Leave a review</a>
+      </div>
+
+      <p class="description">
+        These are the pizza bowls that broke the internet in our little corner of it. No flour. No dough. No sad pizza substitute energy.
+        Instead: a skillet-crisped cottage cheese base that gets golden and almost chewy on the edges, then you pile on whatever pizza toppings your heart desires.
+        <strong>48 grams of protein per serving</strong> and it's genuinely one of the most satisfying things I've ever eaten.
+      </p>
+    </div>
+
+    <!-- Action Row -->
+    <div class="action-row">
+      <a href="#" class="action-btn save">♥ Save Recipe</a>
+      <a href="#" class="action-btn">📌 Pin It</a>
+      <a href="#" class="action-btn">🖨️ Print</a>
+      <a href="#" class="action-btn">⭐ Rate It</a>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="quick-stats">
+      <div class="qs-item"><div class="label">Prep</div><div class="value">10 min</div></div>
+      <div class="qs-item"><div class="label">Cook</div><div class="value">15 min</div></div>
+      <div class="qs-item"><div class="label">Total</div><div class="value">25 min</div></div>
+      <div class="qs-item"><div class="label">Servings</div><div class="value">2</div></div>
+      <div class="qs-item protein"><div class="label">Protein</div><div class="value">48g</div></div>
+    </div>
+
+    <!-- Ad in content -->
+    <div class="ad-wrap"><div class="ad-unit" style="height:90px;width:100%;max-width:100%;">Advertisement</div></div>
+
+    <!-- Tip Box -->
+    <div class="tip-box">
+      <div class="tip-label">💡 Sarah's Tip</div>
+      <p>The secret to the crispy base is <strong>full-fat cottage cheese</strong> blended completely smooth. Don't skip the blending step — and let the edges get really golden before you add toppings. That's where the magic happens.</p>
+    </div>
+
+    <!-- Ingredients -->
+    <div class="ingredients-section">
+      <h2>Ingredients</h2>
+      <div class="servings-control">
+        <label>Servings:</label>
+        <button class="btn-count" id="dec" onclick="changeServings(-1)">−</button>
+        <span class="count" id="servCount">2</span>
+        <button class="btn-count" id="inc" onclick="changeServings(1)">+</button>
+      </div>
+
+      <div class="ing-group">
+        <h4>The Base</h4>
+        <ul class="ing-list" id="ing-list">
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount" data-base="2">2 cups</span> whole-milk cottage cheese, blended smooth</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount" data-base="2">2</span> large eggs</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount" data-base="1">1 tsp</span> garlic powder</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount" data-base="1">1 tsp</span> Italian seasoning</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount" data-base="0.5">½ tsp</span> salt</li>
+        </ul>
+      </div>
+      <div class="ing-group">
+        <h4>Toppings</h4>
+        <ul class="ing-list">
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount">½ lb</span> ground turkey, browned</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount">½ cup</span> marinara or pizza sauce</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount">1 cup</span> shredded low-moisture mozzarella</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount">½ tsp</span> red pepper flakes (optional)</li>
+          <li><input type="checkbox" onchange="this.parentElement.classList.toggle('checked')"><span class="amount">handful</span> fresh basil to serve</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Ad in content -->
+    <div class="ad-wrap"><div class="ad-unit" style="height:90px;width:100%;max-width:100%;">Advertisement</div></div>
+
+    <!-- Instructions -->
+    <div class="instructions-section">
+      <h2>Instructions</h2>
+
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h4>Preheat & prep</h4>
+          <p>Preheat your oven to 400°F (200°C). Place a 10-inch oven-safe skillet (cast iron works best) in the oven while it preheats — a hot pan is the key to a crispy base.</p>
+          <span class="time-tag">⏱ 10 min preheat</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h4>Blend the base</h4>
+          <p>Add the cottage cheese and eggs to a blender. Blend on high for 45 seconds until completely smooth — no curds visible. Season with garlic powder, Italian seasoning, and salt. Give it one more blend pulse to combine.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h4>Bake the base</h4>
+          <p>Carefully remove the hot skillet from the oven. Spray with cooking spray, then pour in the cottage cheese mixture. It should sizzle — that's what you want. Bake for 12–15 minutes until the edges are deep golden and the center is fully set. Don't rush this step.</p>
+          <span class="time-tag">⏱ 12–15 min</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h4>Cook the turkey topping</h4>
+          <p>While the base bakes, brown the ground turkey in a separate pan over medium-high heat, breaking it up as it cooks. Season with a pinch of Italian seasoning, garlic, and salt. Cook until no pink remains, about 6 minutes.</p>
+          <span class="time-tag">⏱ 6 min</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-body">
+          <h4>Top and broil</h4>
+          <p>Remove the base from the oven. Spread the marinara sauce over it, leaving a small border around the edges. Scatter the cooked turkey evenly, then top with mozzarella. Switch your oven to broil and place the skillet back under the broiler for 2–3 minutes until the cheese is bubbling and golden in spots. Watch it closely!</p>
+          <span class="time-tag">⏱ 3 min broil</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">6</div>
+        <div class="step-body">
+          <h4>Rest and serve</h4>
+          <p>Let the bowl rest for 2 minutes before cutting — this helps it hold together cleanly when you slice it into wedges directly from the skillet. Top with fresh basil and red pepper flakes if you like heat. Serve immediately.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nutrition -->
+    <div class="nutrition-section">
+      <h2>Nutrition Per Serving</h2>
+      <div class="nutrition-grid">
+        <div class="nut-item"><strong class="hi">48g</strong><small>Protein</small></div>
+        <div class="nut-item"><strong>380</strong><small>Calories</small></div>
+        <div class="nut-item"><strong>18g</strong><small>Carbohydrates</small></div>
+        <div class="nut-item"><strong>14g</strong><small>Total Fat</small></div>
+        <div class="nut-item"><strong>6g</strong><small>Fiber</small></div>
+        <div class="nut-item"><strong>8g</strong><small>Sugar</small></div>
+        <div class="nut-item"><strong>620mg</strong><small>Sodium</small></div>
+        <div class="nut-item"><strong>220mg</strong><small>Calcium</small></div>
+      </div>
+      <p class="nut-disclaimer">* Nutritional values are estimates based on the specific ingredients used. Exact values will vary depending on brands, portion size, and substitutions. This information is provided as a courtesy and should not be used as a substitute for professional nutritional advice.</p>
+    </div>
+
+    <!-- Reviews -->
+    <div class="reviews-section" id="reviews">
+      <h2>Reader Reviews (847)</h2>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">👩</div>
+          <div>
+            <div class="reviewer-name">Melissa T.</div>
+            <div class="review-date">February 2025</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Made this three times this week. THREE TIMES. My husband who is extremely skeptical of "healthy" food said it was the best thing I've made in months. That base gets so crispy on the edges it's almost like a thin-crust pizza. 48g of protein is insane.</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">🧑</div>
+          <div>
+            <div class="reviewer-name">Jake R.</div>
+            <div class="review-date">January 2025</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">I was very skeptical — cottage cheese pizza? But the blended base is genius. It's creamy and slightly tangy and it absolutely crisps up beautifully. Used Italian sausage instead of turkey and it was phenomenal. This is now in my permanent rotation.</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">👩</div>
+          <div>
+            <div class="reviewer-name">Priya M.</div>
+            <div class="review-date">January 2025</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">Absolutely delicious. I made mine with veggie toppings — roasted red pepper, olives, and fresh basil — and it hit 32g protein. Still incredible. Took mine out at 14 minutes and the edges were perfectly crispy. Thank you for this recipe!</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div class="email-widget">
+      <h3>Love this recipe?</h3>
+      <p>Get our free 7-day high-protein meal plan with a new favorite every day.</p>
+      <input type="email" placeholder="your@email.com" aria-label="Email">
+      <button>Send My Plan!</button>
+      <small>Join 14,000+ readers. No spam.</small>
+    </div>
+
+    <div class="ad-unit ad-rectangle">Advertisement</div>
+
+    <div class="sidebar-widget">
+      <h4>You'll Also Love</h4>
+      <ul style="list-style:none;">
+        <li style="display:flex;gap:0.75rem;padding:0.75rem 0;border-bottom:1px solid var(--light-gray);align-items:center;">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=120&q=75" alt="" style="width:58px;height:58px;border-radius:8px;object-fit:cover;flex-shrink:0;">
+          <div><a href="recipe-single.html" style="font-size:0.84rem;font-weight:500;color:var(--charcoal);text-decoration:none;line-height:1.4;">Marry Me Chicken Cottage Cheese Alfredo</a><div style="font-size:0.7rem;color:var(--rust);font-weight:600;margin-top:3px;">55g protein</div></div>
+        </li>
+        <li style="display:flex;gap:0.75rem;padding:0.75rem 0;border-bottom:1px solid var(--light-gray);align-items:center;">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=120&q=75" alt="" style="width:58px;height:58px;border-radius:8px;object-fit:cover;flex-shrink:0;">
+          <div><a href="recipe-single.html" style="font-size:0.84rem;font-weight:500;color:var(--charcoal);text-decoration:none;line-height:1.4;">Fluffy Cottage Cheese Pancakes</a><div style="font-size:0.7rem;color:var(--rust);font-weight:600;margin-top:3px;">31g protein</div></div>
+        </li>
+        <li style="display:flex;gap:0.75rem;padding:0.75rem 0;align-items:center;">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=120&q=75" alt="" style="width:58px;height:58px;border-radius:8px;object-fit:cover;flex-shrink:0;">
+          <div><a href="recipe-single.html" style="font-size:0.84rem;font-weight:500;color:var(--charcoal);text-decoration:none;line-height:1.4;">Greek Chicken & Feta Flatbreads</a><div style="font-size:0.7rem;color:var(--rust);font-weight:600;margin-top:3px;">36g protein</div></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="sidebar-widget">
+      <h4>Protein Per Ingredient</h4>
+      <div style="display:flex;flex-direction:column;gap:0.5rem;margin-top:0.5rem;">
+        <div style="display:flex;justify-content:space-between;font-size:0.85rem;padding:0.5rem 0;border-bottom:1px solid var(--light-gray);"><span>Cottage Cheese (1 cup)</span><span style="font-weight:700;color:var(--rust);">25g</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:0.85rem;padding:0.5rem 0;border-bottom:1px solid var(--light-gray);"><span>Ground Turkey (½ lb)</span><span style="font-weight:700;color:var(--rust);">56g</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:0.85rem;padding:0.5rem 0;border-bottom:1px solid var(--light-gray);"><span>Eggs (2 large)</span><span style="font-weight:700;color:var(--rust);">12g</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:0.85rem;padding:0.5rem 0;"><span>Mozzarella (1 cup)</span><span style="font-weight:700;color:var(--rust);">28g</span></div>
+      </div>
+    </div>
+
+    <div class="ad-unit ad-rectangle">Advertisement</div>
+
+  </aside>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="index.html" class="footer-logo">Protein &amp; Thyme</a>
+      <p class="footer-bio">High-protein recipes for people who love food and care about what they eat.</p>
+      <div class="social-row"><a href="#" aria-label="Instagram">📸</a><a href="#" aria-label="Pinterest">📌</a><a href="#" aria-label="TikTok">🎵</a><a href="#" aria-label="YouTube">▶️</a></div>
+    </div>
+    <div class="footer-col"><h5>Top Recipes</h5><ul><li><a href="recipe-single.html">Cottage Cheese Pizza Bowls</a></li><li><a href="recipe-single.html">Turkey & Lentil Chili</a></li><li><a href="recipe-single.html">Teriyaki Salmon Bowls</a></li></ul></div>
+    <div class="footer-col"><h5>Categories</h5><ul><li><a href="recipes.html">Protein Breakfast</a></li><li><a href="recipes.html">Protein Dinners</a></li><li><a href="recipes.html">Meal Prep</a></li></ul></div>
+    <div class="footer-col"><h5>Site</h5><ul><li><a href="about.html">About Sarah</a></li><li><a href="meal-planner.html">Meal Planner</a><a href="meal-plan.html">Free Meal Plan</a></li><li><a href="nutrition-tips.html">Nutrition Tips</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Protein & Thyme · All rights reserved</p>
+    <p style="opacity:0.45;">Nutritional info is estimated. Always consult a professional.</p>
+  </div>
+</footer>
+
+<script>
+  let servings = 2;
+  function changeServings(delta) {
+    servings = Math.max(1, Math.min(12, servings + delta));
+    document.getElementById('servCount').textContent = servings;
+  }
+</script>
+</body>
+</html>
